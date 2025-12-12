@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+fastenv/
+
+# Excel files
+*.xlsx
+
+# IDE or system files
+.vscode/
+*.log
